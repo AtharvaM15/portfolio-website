@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Atharva Musale — Computer Engineering student and full-stack web developer from Pune."
+    >
+
+    <title>Atharva Musale | Full-Stack Developer</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                        mono: ["JetBrains Mono", "monospace"]
+                    },
+                    colors: {
+                        accent: "#a3e635"
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+    <nav class="nav-container">
+
+        <a href="#home" class="logo">
+            AM<span>.</span>
+        </a>
+
+        <div class="desktop-nav">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <a href="#contact" class="nav-button">
+            Let's Talk
+        </a>
+
+        <button
+            id="menuButton"
+            class="mobile-menu-button"
+            aria-label="Open menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+</header>
+
+
+<main>
+
+<!-- ================= HERO ================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-glow"></div>
+
+    <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+
+            <div class="availability">
+                <span></span>
+                Available for opportunities
+            </div>
+
+            <p class="hello">
+                Hello, I'm
+            </p>
+
+            <h1>
+                Atharva
+                <strong>Musale.</strong>
+            </h1>
+
+            <h2>
+                Computer Engineering Student
+                <span>/</span>
+                Full-Stack Developer
+            </h2>
+
+            <p class="hero-description">
+                I build responsive, user-focused web applications with
+                React, Node.js, JavaScript and modern web technologies.
+                Passionate about solving problems and turning ideas into
+                real products.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-button">
+                    View My Work →
+                </a>
+
+                <a
+                    href="assets/Atharva_Musale_Resume.pdf"
+                    download
+                    class="secondary-button"
+                >
+                    Download Resume
+                </a>
+
+            </div>
+
+            <div class="hero-meta">
+                <span>PUNE, INDIA</span>
+                <span>•</span>
+                <span>230+ PROBLEMS SOLVED</span>
+                <span>•</span>
+                <span>STATE-LEVEL CHESS</span>
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO -->
+
+        <div class="photo-wrapper reveal">
+
+            <div class="photo-glow"></div>
+
+            <div class="photo-card">
+
+                
+
+                    <img
+                        src="IMAGE.jpeg"
+                        alt="Atharva Musale"
+                    >
+               
+
+                <div class="photo-placeholder">
+
+                    <div class="photo-initials">
+                        AM
+                    </div>
+
+                    <p>Your Photo</p>
+
+                    <small>
+                        Add assets/atharva.jpg
+                    </small>
+
+                </div>
+
+                <div class="photo-label">
+                    <span>ATHARVA / 01</span>
+                    <span>DEV</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="section dark-section">
+
+    <div class="container">
+
+        <div class="two-column">
+
+            <div class="reveal">
+
+                <p class="section-label">
+                    01 / ABOUT
+                </p>
+
+                <h2 class="section-heading">
+                    Building with
+                    <span>purpose.</span>
+                </h2>
+
+            </div>
+
+            <div class="reveal">
+
+                <p class="large-text">
+                    I'm a Computer Engineering student at
+                    <strong>
+                        Nutan Maharashtra Institute of Engineering and Technology
+                    </strong>
+                    with hands-on experience in full-stack web development.
+                </p>
+
+                <p class="body-text">
+                    I enjoy building products that solve practical problems.
+                    My experience spans React.js, Node.js, REST APIs,
+                    Supabase and responsive frontend development.
+                </p>
+
+                <p class="body-text">
+                    Outside development, competitive programming and chess
+                    have strengthened my analytical thinking, strategic
+                    decision-making and ability to stay composed under pressure.
+                </p>
+
+                <div class="stats">
+
+                    <div>
+                        <strong>230+</strong>
+                        <span>Problems Solved</span>
+                    </div>
+
+                    <div>
+                        <strong>60+</strong>
+                        <span>Chess Tournaments</span>
+                    </div>
+
+                    <div>
+                        <strong>3</strong>
+                        <span>Chess Wins</span>
+                    </div>
+
+                    <div>
+                        <strong>1</strong>
+                        <span>Research Paper</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="section">
+
+    <div class="container">
+
+        <div class="section-header reveal">
+
+            <p class="section-label">
+                02 / TECHNICAL SKILLS
+            </p>
+
+            <h2 class="section-heading">
+                Tools I work with.
+            </h2>
+
+        </div>
+
+
+        <div class="skills-grid">
+
+            <div class="skill-card reveal">
+                <span>01</span>
+                <h3>Programming</h3>
+
+                <div class="tags">
+                    <b>C++</b>
+                    <b>JavaScript</b>
+                    <b>Python</b>
+                    <b>Java</b>
+                    <b>C</b>
+                </div>
+            </div>
+
+
+            <div class="skill-card reveal">
+                <span>02</span>
+                <h3>Frontend Development</h3>
+
+                <div class="tags">
+                    <b>React.js</b>
+                    <b>HTML5</b>
+                    <b>CSS3</b>
+                    <b>Tailwind CSS</b>
+                    <b>Next.js</b>
+                </div>
+            </div>
+
+
+            <div class="skill-card reveal">
+                <span>03</span>
+                <h3>Backend & APIs</h3>
+
+                <div class="tags">
+                    <b>Node.js</b>
+                    <b>Express.js</b>
+                    <b>REST APIs</b>
+                    <b>Supabase</b>
+                </div>
+            </div>
+
+
+            <div class="skill-card reveal">
+                <span>04</span>
+                <h3>Databases</h3>
+
+                <div class="tags">
+                    <b>MongoDB</b>
+                    <b>MySQL</b>
+                    <b>Supabase</b>
+                </div>
+            </div>
+
+
+            <div class="skill-card reveal">
+                <span>05</span>
+                <h3>Development Tools</h3>
+
+                <div class="tags">
+                    <b>Git</b>
+                    <b>GitHub</b>
+                    <b>VS Code</b>
+                    <b>Postman</b>
+                    <b>Vercel</b>
+                </div>
+            </div>
+
+
+            <div class="skill-card accent-card reveal">
+                <span>06</span>
+                <h3>Core Focus</h3>
+
+                <div class="tags">
+                    <b>Problem Solving</b>
+                    <b>Full Stack</b>
+                    <b>UI/UX</b>
+                    <b>DSA</b>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EXPERIENCE ================= -->
+
+<section id="experience" class="section dark-section">
+
+    <div class="container">
+
+        <div class="section-header reveal">
+
+            <p class="section-label">
+                03 / EXPERIENCE
+            </p>
+
+            <h2 class="section-heading">
+                Where I've worked.
+            </h2>
+
+        </div>
+
+
+        <div class="experience">
+
+            <div class="timeline"></div>
+
+            <div class="experience-card reveal">
+
+                <div class="timeline-dot"></div>
+
+                <div class="experience-top">
+
+                    <div>
+
+                        <p class="date">
+                            SEP 21, 2025 — OCT 21, 2025
+                        </p>
+
+                        <h3>
+                            Web Development Intern
+                        </h3>
+
+                        <p class="company">
+                            KODBUD · Remote
+                        </p>
+
+                    </div>
+
+                    <span class="badge">
+                        INTERNSHIP
+                    </span>
+
+                </div>
+
+
+                <div class="experience-points">
+
+                    <p>
+                        <span>•</span>
+                        Developed and shipped responsive web application
+                        features using React.js and Node.js under production
+                        timelines.
+                    </p>
+
+                    <p>
+                        <span>•</span>
+                        Integrated RESTful APIs and debugged cross-browser
+                        compatibility issues, improving UI performance
+                        and stability.
+                    </p>
+
+                    <p>
+                        <span>•</span>
+                        Collaborated with the development team using Git
+                        workflows including branching, pull requests
+                        and code reviews.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="section">
+
+    <div class="container">
+
+        <div class="section-header project-header reveal">
+
+            <div>
+                <p class="section-label">
+                    04 / SELECTED WORK
+                </p>
+
+                <h2 class="section-heading">
+                    Things I've built.
+                </h2>
+            </div>
+
+            <p>
+                Projects demonstrating full-stack development,
+                product thinking and practical problem solving.
+            </p>
+
+        </div>
+
+
+        <div class="projects-grid">
+
+            <!-- CIVICSETU -->
+
+            <article class="project-card reveal">
+
+                <div class="project-preview civic-preview">
+
+                    <div class="fake-browser">
+
+                        <div class="browser-top">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="browser-body">
+
+                            <div class="browser-sidebar"></div>
+
+                            <div class="browser-main">
+
+                                <div class="dashboard-cards">
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                </div>
+
+                                <div class="dashboard-line"></div>
+                                <div class="dashboard-line short"></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <span class="live-badge">
+                        LIVE
+                    </span>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-title">
+
+                        <div>
+
+                            <p class="project-number">
+                                01 / FULL STACK
+                            </p>
+
+                            <h3>
+                                CivicSetu
+                            </h3>
+
+                        </div>
+
+                        <a
+                            href="https://civicsetu.vercel.app"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="circle-link"
+                        >
+                            ↗
+                        </a>
+
+                    </div>
+
+                    <p class="body-text">
+                        Citizen grievance and civic engagement platform
+                        enabling citizens to register complaints and track
+                        resolution status in real time.
+                    </p>
+
+                    <div class="tags">
+                        <b>React.js</b>
+                        <b>Node.js</b>
+                        <b>Supabase</b>
+                        <b>REST API</b>
+                    </div>
+
+                    <p class="project-note">
+                        Recognized at Anveshana Hackathon 2024 for
+                        innovation and social impact.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PORTFOLIO -->
+
+            <article class="project-card reveal">
+
+                <div class="project-preview portfolio-preview">
+
+                    <div class="fake-browser">
+
+                        <div class="browser-top">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="browser-body">
+
+                            <div class="browser-sidebar"></div>
+
+                            <div class="browser-main">
+
+                                <div class="portfolio-heading"></div>
+
+                                <div class="dashboard-line"></div>
+
+                                <div class="portfolio-boxes">
+                                    <div></div>
+                                    <div></div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-title">
+
+                        <div>
+
+                            <p class="project-number">
+                                02 / PERSONAL
+                            </p>
+
+                            <h3>
+                                Portfolio Website
+                            </h3>
+
+                        </div>
+
+                        <a href="#home" class="circle-link">
+                            ↗
+                        </a>
+
+                    </div>
+
+                    <p class="body-text">
+                        Responsive personal portfolio designed around
+                        modern UI/UX principles with end-to-end version
+                        control using GitHub.
+                    </p>
+
+                    <div class="tags">
+                        <b>HTML</b>
+                        <b>CSS</b>
+                        <b>JavaScript</b>
+                        <b>Responsive UI</b>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section id="achievements" class="section dark-section">
+
+    <div class="container">
+
+        <div class="section-header reveal">
+
+            <p class="section-label">
+                05 / ACHIEVEMENTS
+            </p>
+
+            <h2 class="section-heading">
+                Beyond the code.
+            </h2>
+
+        </div>
+
+
+        <div class="achievements-grid">
+
+            <div class="achievement-card reveal">
+                <strong>230+</strong>
+                <h3>Competitive Programming</h3>
+                <p>Problems solved across LeetCode and CodeChef.</p>
+            </div>
+
+            <div class="achievement-card reveal">
+                <strong>2★</strong>
+                <h3>CodeChef</h3>
+                <p>2-star rating with maximum rating of 1454.</p>
+            </div>
+
+            <div class="achievement-card reveal">
+                <strong>60+</strong>
+                <h3>Chess Tournaments</h3>
+                <p>State-level chess player with 3 tournament wins.</p>
+            </div>
+
+            <div class="achievement-card reveal">
+                <strong>#1</strong>
+                <h3>Avishkar Competition</h3>
+                <p>Secured first prize in the intercollege poster competition.</p>
+            </div>
+
+            <div class="achievement-card reveal">
+                <strong>2024</strong>
+                <h3>Anveshana Hackathon</h3>
+                <p>CivicSetu recognized for innovation and social impact.</p>
+            </div>
+
+            <div class="achievement-card reveal">
+                <strong>01</strong>
+                <h3>Research Publication</h3>
+                <p>
+                    Published research on giving second life to EV batteries
+                    through home photovoltaic systems.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EDUCATION ================= -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="two-column">
+
+            <div class="reveal">
+
+                <p class="section-label">
+                    06 / EDUCATION
+                </p>
+
+                <h2 class="section-heading">
+                    Learning
+                    <span>every day.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="reveal education-content">
+
+                <div class="education-card">
+
+                    <p class="date">
+                        DEC 2024 — MAY 2028
+                    </p>
+
+                    <h3>
+                        B.E. Computer Engineering
+                    </h3>
+
+                    <p>
+                        Nutan Maharashtra Institute of Engineering
+                        and Technology
+                    </p>
+
+                    <small>
+                        Talegaon, Pune
+                    </small>
+
+                </div>
+
+
+                <div class="education-small-grid">
+
+                    <div class="education-card">
+
+                        <span>2024</span>
+
+                        <h3>
+                            HSC — Science (PCM)
+                        </h3>
+
+                        <small>
+                            Vishwakalyan Junior College
+                        </small>
+
+                    </div>
+
+
+                    <div class="education-card">
+
+                        <span>2022</span>
+
+                        <h3>
+                            SSC
+                        </h3>
+
+                        <small>
+                            Amrita Vidyalayam
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact-section">
+
+    <div class="contact-glow"></div>
+
+    <div class="container contact-content reveal">
+
+        <p class="section-label">
+            07 / CONTACT
+        </p>
+
+        <h2>
+            Let's build
+            <span>something.</span>
+        </h2>
+
+        <p>
+            Have an opportunity, project idea, or just want to connect?
+            My inbox is always open.
+        </p>
+
+        <a
+            href="mailto:atharvamusale07work@gmail.com"
+            class="primary-button"
+        >
+            atharvamusale07work@gmail.com
+        </a>
+
+
+        <!--
+            Replace # below with your actual URLs.
+            The resume supplied does not contain the profile URLs.
+        -->
+
+        <div class="social-links">
+
+            <a href="#" target="_blank" rel="noopener noreferrer">
+                LinkedIn ↗
+            </a>
+
+            <a href="#" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+            <a href="#" target="_blank" rel="noopener noreferrer">
+                LeetCode ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <p>
+            © <span id="year"></span> ATHARVA MUSALE
+        </p>
+
+        <p>
+            DESIGNED & BUILT WITH CODE
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
